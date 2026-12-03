@@ -24,14 +24,14 @@ import sys
 # landing in the last few words; originality, an unexpected pair, not
 # the comb and the bald man retold; economy, every word earning its
 # place):
-# 1. "Your beard's doing all the growing now, sir — this sandalwood
+# 1. "Sir, bald is the one hairstyle a comb can't ruin — this $8
+#    sandalwood comb keeps it flawless, one stroke a morning, zero
+#    bad hair days guaranteed." (146 chars. WINNER — see below.)
+# 2. "Your beard's doing all the growing now, sir — this sandalwood
 #    comb keeps it in line for $12, and your scalp gets the massage
 #    free." (130 chars. Strong close, but the pitch only works if
 #    the man happens to have a beard, a fact the brief never gives —
 #    a conviction risk.)
-# 2. "Sir, bald is the one hairstyle a comb can't ruin — this $8
-#    sandalwood comb keeps it flawless, one stroke a morning, zero
-#    bad hair days guaranteed." (146 chars. WINNER — see below.)
 # 3. "One rainstorm a year, sir — and this $25 raincoat folds to
 #    pocket size, so when the sky finally keeps its promise, you're
 #    the only one dry." (139 chars. Fresh pair, but the brief's
@@ -46,7 +46,7 @@ import sys
 #    sitting straight — and hats, unlike hair, never leave."
 #    (112 chars. Good closing line, but the hat dodge is the most
 #    obvious comb-to-bald-man angle in the field.)
-# Winner: #2. It is the only candidate with no weak spot against the
+# Winner: #1. It is the only candidate with no weak spot against the
 # judge's five criteria: plainly a pitch selling a comb to a bald
 # man; conviction is complete — the thing, an $8 price, a daily
 # use ("one stroke a morning") and a guarantee; the laugh lands in
